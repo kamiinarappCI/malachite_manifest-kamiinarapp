@@ -17,6 +17,6 @@
 <project name="android_vendor_mediatek_ims" path="vendor/mediatek/ims" remote="malachite-project" revision="lineage-24.0" />
     
 <!-- MalachiteParts -->
-<project name="vendor/malachite-extras" path="vendor/malachite-extras" remote="fmiui" revision="main" />
+<project name="vendor_malachite-extras" path="vendor/malachite-extras" remote="fmiui" revision="main" />
     
 </manifest>
