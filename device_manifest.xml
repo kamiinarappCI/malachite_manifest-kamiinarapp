@@ -3,10 +3,10 @@
 
 <remote name="malachite-project" fetch="https://github.com/malachite-project" />
 <remote name="fmiui" fetch="https://github.com/FMIUI" />
-<remote name="kamiinarapp" fetch="https://github.com/kamiinarappCI" />
+<remote name="kamiinarappCI" fetch="https://github.com/kamiinarappCI" />
     
 <!-- Device Sources -->
-<project name="android_device_xiaomi_malachite" path="device/xiaomi/malachite" remote="kamiinarapp" revision="lineage-24.0" />
+<project name="android_device_xiaomi_malachite" path="device/xiaomi/malachite" remote="kamiinarappCI" revision="lineage-24.0" />
 <project name="proprietary_vendor_xiaomi_malachite" path="vendor/xiaomi/malachite" remote="malachite-project" revision="lineage-24.0" />
 <project name="android_device_xiaomi_malachite-kernel" path="device/xiaomi/malachite-kernel" remote="malachite-project" revision="lineage-24.0" />
 <project name="android_hardware_mediatek" path="hardware/mediatek" remote="malachite-project" revision="lineage-24.0" />
