@@ -3,18 +3,18 @@
 
 <remote name="malachite-project" fetch="https://github.com/malachite-project" />
 <remote name="fmiui" fetch="https://github.com/FMIUI" />
-<remote name="kamiinarappCI" fetch="https://github.com/kamiinarappCI" />
+<remote name="koyanagikahoCI" fetch="https://github.com/koyanagikahoCI" />
     
 <!-- Device Sources -->
-<project name="android_device_xiaomi_malachite" path="device/xiaomi/malachite" remote="kamiinarappCI" revision="lineage-24.0" />
-<project name="proprietary_vendor_xiaomi_malachite" path="vendor/xiaomi/malachite" remote="malachite-project" revision="lineage-24.0" />
-<project name="android_device_xiaomi_malachite-kernel" path="device/xiaomi/malachite-kernel" remote="malachite-project" revision="lineage-24.0" />
-<project name="android_hardware_mediatek" path="hardware/mediatek" remote="malachite-project" revision="lineage-24.0" />
-<project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="malachite-project" revision="lineage-24.0" />
+<project name="android_device_xiaomi_malachite" path="device/xiaomi/malachite" remote="koyanagikahoCI" revision="alpha" />
+<project name="proprietary_vendor_xiaomi_malachite" path="vendor/xiaomi/malachite" remote="malachite-project" revision="lineage-23.2" />
+<project name="android_device_xiaomi_malachite-kernel" path="device/xiaomi/malachite-kernel" remote="malachite-project" revision="lineage-23.2" />
+<project name="android_hardware_mediatek" path="hardware/mediatek" remote="malachite-project" revision="lineage-23.2" />
+<project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="malachite-project" revision="lineage-23.2" />
     
 <!-- SE-Policy Stuff -->
-<project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="malachite-project" revision="lineage-24.0" />
-<project name="android_vendor_mediatek_ims" path="vendor/mediatek/ims" remote="malachite-project" revision="lineage-24.0" />
+<project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="malachite-project" revision="lineage-23.2" />
+<project name="android_vendor_mediatek_ims" path="vendor/mediatek/ims" remote="malachite-project" revision="lineage-23.2" />
     
 <!-- MalachiteParts -->
 <project name="vendor_malachite-extras" path="vendor/malachite-extras" remote="fmiui" revision="main" />
