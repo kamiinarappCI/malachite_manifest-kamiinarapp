@@ -18,8 +18,5 @@
     
 <!-- MalachiteParts -->
 <project name="vendor_malachite-extras" path="vendor/malachite-extras" remote="fmiui" revision="main" />
-
-<!-- Dolby -->
-<project name="android_hardware_dolby" path="hardware/dolby" remote="fmiui" revision="pixelos" />
     
 </manifest>
