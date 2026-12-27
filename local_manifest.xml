@@ -4,9 +4,10 @@
 
   <!-- Remotes -->
   <remote name="fmiui" fetch="https://github.com/FMIUI/" />
-
+  <remote name="kaho" fetch="https://github.com/koyanagikahoCI/" />
+  
   <!-- Device -->
-  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="fmiui" revision="pixelos" />
+  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="kaho" revision="rising-17" />
   <project path="device/xiaomi/malachite-kernel" name="android_device_xiaomi_malachite-kernel" remote="fmiui" revision="lineage-24.0" />
   <project path="vendor/xiaomi/malachite" name="proprietary_vendor_xiaomi_malachite" remote="fmiui" revision="lineage-24.0" />
   
