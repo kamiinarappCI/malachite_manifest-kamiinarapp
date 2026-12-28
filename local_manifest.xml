@@ -24,5 +24,6 @@
 
   <!-- Add-on -->
   <project path="vendor/malachite-extras" name="vendor_malachite-extras" remote="fmiui" revision="main" />
+  <remove-project path="vendor/qcom/opensource/vibrator" optional="true" />
   <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom_opensource_vibrator" remote="fmiui" revision="lineage-24.0" />
 </manifest>
